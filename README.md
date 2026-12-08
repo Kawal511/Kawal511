@@ -42,7 +42,7 @@
 ### Currently
 
 - Exploring **MLOps** with LangGraph & n8n automation pipelines
-- AI and ML Menter at **DJS InfoMatrix** building production-grade AI systems
+- AI and ML Mentor at **DJS InfoMatrix** building production-grade AI systems
 - Competing in hackathons across **AI, ML, Data Science & UI/UX** domains
 - Researching **multi-modal deep learning** and **RAG pipeline architectures**
 
